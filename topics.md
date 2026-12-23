@@ -314,7 +314,7 @@
 
 - [fastfetch-cli/fastfetch](https://github.com/fastfetch-cli/fastfetch) - A maintained, feature-rich and performance oriented, neofetch like system information tool.
 - [cstate/cstate](https://github.com/cstate/cstate) - 🔥 Open source static (serverless) status page. Uses hyperfast Go & Hugo, minimal HTML/CSS/JS, customizable, outstanding browser support (IE8+), preloaded CMS, read-only API, badges & more.
-- [Specy/genshin-music](https://github.com/Specy/genshin-music) - A music composer and song learning webapp made for the games Genshin and Sky Cotl. Made with Next.js, WebMIDI, WebAudio, pixi.js
+- [Specy/nightchime](https://github.com/Specy/nightchime) - A music composer and song learning webapp made for the games Genshin and Sky Cotl. Made with sveltekit, WebMIDI, WebAudio, pixi.js
 - [Bluegrams/Vividl](https://github.com/Bluegrams/Vividl) - Modern Windows GUI for youtube-dl/ yt-dlp. Download videos from hundreds of websites.
 - [XorTroll/emuiibo](https://github.com/XorTroll/emuiibo) - Virtual amiibo (amiibo emulation) system for Nintendo Switch
 - [XorTroll/Goldleaf](https://github.com/XorTroll/Goldleaf) - 🍂 Multipurpose homebrew tool for Nintendo Switch
@@ -422,13 +422,12 @@
 ## music 
 
 - [TibixDev/GenshinLyreParser](https://github.com/TibixDev/GenshinLyreParser) - Genshin Lyre Parser is a webapp that can parse notes from any Genshin Impact lyre video.
-- [Specy/genshin-music](https://github.com/Specy/genshin-music) - A music composer and song learning webapp made for the games Genshin and Sky Cotl. Made with Next.js, WebMIDI, WebAudio, pixi.js
+- [Specy/nightchime](https://github.com/Specy/nightchime) - A music composer and song learning webapp made for the games Genshin and Sky Cotl. Made with sveltekit, WebMIDI, WebAudio, pixi.js
 - [Nigh/DoMiSo-Universal](https://github.com/Nigh/DoMiSo-Universal) - Automatic play Instrument in Games
 
 ## nextjs 
 
 - [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) - ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS
-- [Specy/genshin-music](https://github.com/Specy/genshin-music) - A music composer and song learning webapp made for the games Genshin and Sky Cotl. Made with Next.js, WebMIDI, WebAudio, pixi.js
 
 ## node 
 
@@ -599,7 +598,7 @@
 ## pwa 
 
 - [hemanth/awesome-pwa](https://github.com/hemanth/awesome-pwa) - A curated list of Progressive Web Apps, resources, tools and articles
-- [Specy/genshin-music](https://github.com/Specy/genshin-music) - A music composer and song learning webapp made for the games Genshin and Sky Cotl. Made with Next.js, WebMIDI, WebAudio, pixi.js
+- [Specy/nightchime](https://github.com/Specy/nightchime) - A music composer and song learning webapp made for the games Genshin and Sky Cotl. Made with sveltekit, WebMIDI, WebAudio, pixi.js
 
 ## python 
 
@@ -615,7 +614,6 @@
 
 - [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) - ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models. Pay-as-you-go saves you more. Available on Web, iOS, macOS
 - [alphasp/pxview](https://github.com/alphasp/pxview) - An unofficial Pixiv app client for Android and iOS, built with React Native.
-- [Specy/genshin-music](https://github.com/Specy/genshin-music) - A music composer and song learning webapp made for the games Genshin and Sky Cotl. Made with Next.js, WebMIDI, WebAudio, pixi.js
 
 ## react-native 
 
@@ -656,6 +654,7 @@
 ## svelte 
 
 - [simeydotme/pokemon-cards-css](https://github.com/simeydotme/pokemon-cards-css) - A collection of advanced CSS styles to create realistic-looking effects for the faces of Pokemon cards.
+- [Specy/nightchime](https://github.com/Specy/nightchime) - A music composer and song learning webapp made for the games Genshin and Sky Cotl. Made with sveltekit, WebMIDI, WebAudio, pixi.js
 
 ## swift 
 
